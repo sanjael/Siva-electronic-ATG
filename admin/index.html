@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Admin Login | Siva Electronics &amp; Home Appliances</title>
+  <link rel="icon" type="image/jpeg" href="../assets/images/siva-logo.jpg">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="login-wrap">
+    <div class="login-card">
+      <div style="text-align:center;margin-bottom:1.25rem;">
+        <img src="../assets/images/siva-logo.jpg" alt="Siva Logo" style="width:68px;height:68px;border-radius:50%;object-fit:cover;border:3px solid #C62828;margin:0 auto 0.6rem;">
+        <h1 style="font-size:1.3rem;font-weight:900;color:#991B1B;">Siva Electronics Admin</h1>
+        <p style="font-size:0.84rem;color:#64748B;">Aranthangi Showroom Management Portal</p>
+      </div>
+
+      <div id="loginAlert" class="alert error"></div>
+
+      <form id="loginForm" style="display:flex;flex-direction:column;gap:0.9rem;">
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" required autocomplete="username">
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" required autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn btn-red" id="loginBtn" style="padding:0.72rem;font-size:0.95rem;">Sign In</button>
+      </form>
+
+      <div style="text-align:center;margin-top:1.1rem;">
+        <a href="../index.html" style="font-size:0.84rem;color:#991B1B;font-weight:700;text-decoration:none;">← Return to Showroom Website</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (async function () {
+      try {
+        const res = await fetch('/api/admin/session', { cache: 'no-store' });
+        if (res.ok) {
+          window.location.href = '/admin/dashboard.html';
+          return;
+        }
+      } catch {}
+
+      document.getElementById('loginForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const alertEl = document.getElementById('loginAlert');
+        const btn = document.getElementById('loginBtn');
+        alertEl.classList.remove('show');
+        btn.disabled = true;
+        btn.textContent = 'Signing in...';
+
+        try {
+          const res = await fetch('/api/admin/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              username: document.getElementById('username').value,
+              password: document.getElementById('password').value
+            })
+          });
+          const data = await res.json();
+          if (!res.ok || !data.ok) {
+            alertEl.textContent = data.error || 'Login failed.';
+            alertEl.classList.add('show');
+            return;
+          }
+          window.location.href = '/admin/dashboard.html';
+        } catch {
+          alertEl.textContent = 'Network error. Please try again.';
+          alertEl.classList.add('show');
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'Sign In';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

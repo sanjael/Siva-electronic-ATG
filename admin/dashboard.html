@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Admin Dashboard | Siva Electronics &amp; Home Appliances</title>
+  <link rel="icon" type="image/jpeg" href="../assets/images/siva-logo.jpg">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="admin-header">
+    <div style="display:flex;align-items:center;gap:0.75rem;">
+      <img src="../assets/images/siva-logo.jpg" alt="Logo" style="width:42px;height:42px;border-radius:50%;border:2px solid #fff;">
+      <div>
+        <div style="font-weight:900;font-size:1.05rem;">Siva Electronics — Admin Panel</div>
+        <div style="font-size:0.76rem;color:#FEF3C7;">Aranthangi Showroom Control Center</div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:0.6rem;">
+      <a href="../index.html" target="_blank" class="btn btn-outline">View Live Storefront ↗</a>
+      <button class="btn btn-danger" onclick="logoutAdmin()">Logout</button>
+    </div>
+  </header>
+
+  <nav class="admin-tabs">
+    <button class="tab-btn active" data-tab="overview">Overview</button>
+    <button class="tab-btn" data-tab="products">Products</button>
+    <button class="tab-btn" data-tab="rates">Brand &amp; Size Rates</button>
+    <button class="tab-btn" data-tab="categories">Categories</button>
+    <button class="tab-btn" data-tab="wedding">Wedding Packages</button>
+  </nav>
+
+  <main class="admin-main">
+    <div id="globalAlert" class="alert"></div>
+
+    <!-- OVERVIEW TAB -->
+    <section id="tab-overview" class="tab-panel">
+      <div class="stats-grid" id="statsGrid"></div>
+      <div class="panel-card" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+        <div>
+          <h2 style="font-size:1.1rem;font-weight:900;color:#991B1B;">Quick Actions</h2>
+          <p style="font-size:0.85rem;color:#64748B;">Changes saved here automatically sync to the live customer catalogue.</p>
+        </div>
+        <button class="btn btn-red" onclick="openProductForm()">+ Quick Add Product</button>
+      </div>
+      <div class="panel-card">
+        <h3 style="font-size:1rem;font-weight:800;margin-bottom:0.75rem;">Recently Updated Products</h3>
+        <div class="table-wrap" id="recentUpdatesTable"></div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS TAB -->
+    <section id="tab-products" class="tab-panel" style="display:none;">
+      <div class="panel-card" id="productFormCard" style="display:none;">
+        <h2 id="productFormTitle" style="font-size:1.1rem;font-weight:900;color:#991B1B;margin-bottom:1rem;">Add / Edit Product</h2>
+        <form id="productForm" style="display:flex;flex-direction:column;gap:1rem;">
+          <input type="hidden" id="prodEditId">
+          <div class="form-grid">
+            <div class="field">
+              <label for="prodCategory">1. Category *</label>
+              <select id="prodCategory" required></select>
+            </div>
+            <div class="field">
+              <label for="prodSubcategory">2. Subcategory</label>
+              <select id="prodSubcategory"></select>
+            </div>
+            <div class="field">
+              <label for="prodBrand">3. Brand *</label>
+              <input type="text" id="prodBrand" required placeholder="e.g. Samsung, LG, Siva Teak">
+            </div>
+            <div class="field">
+              <label for="prodName">4. Product Name *</label>
+              <input type="text" id="prodName" required>
+            </div>
+            <div class="field">
+              <label for="prodOrigPrice">5. Original Price (₹)</label>
+              <input type="number" id="prodOrigPrice" min="0" step="1">
+            </div>
+            <div class="field">
+              <label for="prodOfferPrice">6. Offer Price (₹)</label>
+              <input type="number" id="prodOfferPrice" min="0" step="1">
+            </div>
+            <div class="field">
+              <label for="prodDiscountPreview">7. Auto Discount</label>
+              <input type="text" id="prodDiscountPreview" readonly value="0%">
+            </div>
+            <div class="field">
+              <label for="prodStock">8. Stock Status</label>
+              <select id="prodStock">
+                <option value="in_stock">In Stock</option>
+                <option value="out_of_stock">Out of Stock</option>
+                <option value="draft">Draft</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="prodImageUpload">9. Product Images (Upload JPEG/PNG/WebP — click image to set Primary)</label>
+            <input type="file" id="prodImageUpload" accept="image/jpeg,image/png,image/webp" multiple>
+            <div id="prodImagePreviews" class="img-preview-list"></div>
+          </div>
+
+          <div style="display:flex;gap:1.5rem;flex-wrap:wrap;">
+            <label style="display:flex;align-items:center;gap:0.4rem;font-weight:700;"><input type="checkbox" id="prodFeatured"> Featured Product</label>
+            <label style="display:flex;align-items:center;gap:0.4rem;font-weight:700;"><input type="checkbox" id="prodActive" checked> Active (Visible on Website)</label>
+          </div>
+
+          <div style="display:flex;gap:0.75rem;">
+            <button type="submit" class="btn btn-red">Save Product</button>
+            <button type="button" class="btn btn-outline" onclick="closeProductForm()">Cancel</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;margin-bottom:1rem;">
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <input type="text" id="adminProdSearch" placeholder="Search products..." style="padding:0.48rem 0.75rem;border:1.5px solid #CBD5E1;border-radius:8px;">
+            <select id="adminProdCatFilter" style="padding:0.48rem 0.75rem;border:1.5px solid #CBD5E1;border-radius:8px;"></select>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <button class="btn btn-outline" onclick="bulkAction('publish')">Bulk Publish</button>
+            <button class="btn btn-outline" onclick="bulkAction('hide')">Bulk Hide</button>
+            <button class="btn btn-danger" onclick="bulkAction('delete')">Bulk Delete</button>
+            <button class="btn btn-red" onclick="openProductForm()">+ Add Product</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><input type="checkbox" id="selectAllProds"></th>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Brand</th>
+                <th>Price</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="adminProductsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES TAB -->
+    <section id="tab-categories" class="tab-panel" style="display:none;">
+      <div class="panel-card">
+        <h2 style="font-size:1.1rem;font-weight:900;color:#991B1B;margin-bottom:0.85rem;">Manage Categories &amp; Subcategories</h2>
+        <form id="catForm" class="form-grid" style="margin-bottom:1.25rem;">
+          <div class="field"><label>Category ID</label><input type="text" id="catId" required placeholder="e.g. av"></div>
+          <div class="field"><label>Name</label><input type="text" id="catName" required></div>
+          <div class="field"><label>Tamil Name</label><input type="text" id="catTamil"></div>
+          <div class="field"><label>Subcategories (comma-separated)</label><input type="text" id="catSubs"></div>
+          <div style="display:flex;align-items:end;"><button type="submit" class="btn btn-red">Save Category</button></div>
+        </form>
+        <div class="table-wrap" id="adminCategoriesTable"></div>
+      </div>
+    </section>
+
+    <!-- WEDDING PACKAGES TAB -->
+    <section id="tab-wedding" class="tab-panel" style="display:none;">
+      <div class="panel-card">
+        <h2 style="font-size:1.1rem;font-weight:900;color:#991B1B;margin-bottom:0.85rem;">Manage Wedding Seer Varisai Packages</h2>
+        <form id="pkgForm" class="form-grid" style="margin-bottom:1.25rem;">
+          <input type="hidden" id="pkgId">
+          <div class="field"><label>Package Name *</label><input type="text" id="pkgName" required></div>
+          <div class="field"><label>Tamil Name</label><input type="text" id="pkgTamil"></div>
+          <div class="field"><label>Category</label><input type="text" id="pkgCategory" value="Custom Wedding Packages"></div>
+          <div class="field"><label>Original Price (₹)</label><input type="number" id="pkgOrigPrice" min="0"></div>
+          <div class="field"><label>Offer Price (₹)</label><input type="number" id="pkgOfferPrice" min="0"></div>
+          <div class="field"><label>Description</label><input type="text" id="pkgDesc"></div>
+          <div style="display:flex;align-items:end;"><button type="submit" class="btn btn-red">Save Package</button></div>
+        </form>
+        <div class="table-wrap" id="adminPackagesTable"></div>
+      </div>
+    </section>
+
+    <!-- BRAND & SIZE RATES TAB -->
+    <section id="tab-rates" class="tab-panel" style="display:none;">
+      <div class="panel-card">
+        <h2 style="font-size:1.1rem;font-weight:900;color:#991B1B;margin-bottom:0.35rem;">Manage Brand &amp; Size Rates (All Products)</h2>
+        <p style="font-size:0.84rem;color:#64748B;margin-bottom:1rem;">Choose any product, brand, and size/capacity to set Original Rate (MRP) and Offer Rate. Saved rates appear immediately on the customer website.</p>
+        <div class="form-grid" style="margin-bottom:1rem;">
+          <div class="field">
+            <label for="rateProdSelect">1. Select Product</label>
+            <select id="rateProdSelect"></select>
+          </div>
+          <div class="field">
+            <label for="rateBrandSelect">2. Select Brand / Collection</label>
+            <select id="rateBrandSelect"></select>
+          </div>
+          <div class="field">
+            <label for="rateSizeSelect">3. Select Size / Capacity / Option</label>
+            <select id="rateSizeSelect"></select>
+          </div>
+          <div class="field">
+            <label for="rateOrigInput">4. Original Rate (₹ MRP)</label>
+            <input type="number" id="rateOrigInput" min="0" placeholder="e.g. 29990">
+          </div>
+          <div class="field">
+            <label for="rateOfferInput">5. Offer Rate (₹)</label>
+            <input type="number" id="rateOfferInput" min="0" placeholder="e.g. 21990">
+          </div>
+          <div style="display:flex;align-items:end;gap:0.5rem;">
+            <button type="button" class="btn btn-red" onclick="saveSelectedBrandRate()">Save Rate</button>
+            <button type="button" class="btn btn-outline" onclick="clearSelectedBrandRate()">Clear</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Brand / Collection</th>
+                <th>Size / Option</th>
+                <th>Original Rate (MRP)</th>
+                <th>Offer Rate</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="adminRatesBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

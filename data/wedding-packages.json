@@ -1,0 +1,87 @@
+{
+  "_version": 1,
+  "updatedAt": "2026-12-11T17:05:00.922Z",
+  "items": [
+    {
+      "id": "pkg-utensils",
+      "name": "Traditional Seervarisai Utensils & Brass Collection",
+      "tamilName": "பாரம்பரிய சீர்வரிசை பாத்திரங்கள் தொகுப்பு",
+      "category": "Wedding Utensil Collections",
+      "description": "Complete 51-piece stainless steel vessel set with traditional brass Kuthuvilakku, Kudam, Anda, and storage containers.",
+      "includedProductIds": [
+        "pat-1",
+        "pat-2"
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "images": [
+        "assets/images/siva-banner.jpg"
+      ],
+      "isActive": true,
+      "isFeatured": true,
+      "updatedAt": "2026-12-11T17:05:00.921Z"
+    },
+    {
+      "id": "pkg-furniture",
+      "name": "Pure Teak Bedroom & Living Wedding Furniture Suite",
+      "tamilName": "தேக்கு மர மணமக்கள் பர்னிச்சர் தொகுப்பு",
+      "category": "Furniture Packages",
+      "description": "Pure Teak Queen/King Cot, 3-Door Wardrobe, and LED Dressing Table tailored for wedding homes.",
+      "includedProductIds": [
+        "fur-1",
+        "fur-5"
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "images": [
+        "assets/images/products/fur-1.jpg",
+        "assets/images/products/fur-5.jpg"
+      ],
+      "isActive": true,
+      "isFeatured": true,
+      "updatedAt": "2026-12-11T17:05:00.921Z"
+    },
+    {
+      "id": "pkg-kitchen",
+      "name": "Bride Kitchen Essentials Combo (Mixer + Wet Grinder + Gas Stove)",
+      "tamilName": "சமையலறை சீர்வரிசை தொகுப்பு",
+      "category": "Kitchen Appliance Packages",
+      "description": "Heavy-duty Mixer Grinder, Tabletop Wet Grinder, 3-Burner Glass Top Gas Stove, and Pressure Cooker combo.",
+      "includedProductIds": [
+        "kit-1",
+        "kit-2",
+        "kit-3"
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "images": [
+        "assets/images/products/kit-1.jpg",
+        "assets/images/products/kit-2.jpg"
+      ],
+      "isActive": true,
+      "isFeatured": true,
+      "updatedAt": "2026-12-11T17:05:00.921Z"
+    },
+    {
+      "id": "pkg-electronics",
+      "name": "Smart Home Electronics Seervarisai Combo (4K TV + Fridge + Washer)",
+      "tamilName": "எலக்ட்ரானிக்ஸ் சீர்வரிசை தொகுப்பு",
+      "category": "Electronics Packages",
+      "description": "4K Ultra HD Smart TV, Smart Inverter Refrigerator, and Washing Machine curated for newlyweds.",
+      "includedProductIds": [
+        "av-2",
+        "ref-1",
+        "wash-1"
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "images": [
+        "assets/images/products/av-2.jpg",
+        "assets/images/products/ref-1.jpg"
+      ],
+      "isActive": true,
+      "isFeatured": true,
+      "updatedAt": "2026-12-11T17:05:00.921Z"
+    }
+  ]
+}

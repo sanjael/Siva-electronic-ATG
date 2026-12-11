@@ -1,0 +1,125 @@
+{
+  "_version": 1,
+  "updatedAt": "2026-12-11T17:05:00.922Z",
+  "items": [
+    {
+      "id": "av",
+      "name": "Audio & Visual (4K Smart TVs)",
+      "tamilName": "டிவி & ஆடியோ",
+      "icon": "📺",
+      "image": "assets/images/products/av-1.jpg",
+      "order": 1,
+      "isActive": true,
+      "subcategories": [
+        "LED TVs",
+        "Smart TVs",
+        "4K TVs",
+        "QLED TVs",
+        "Home Theatre Systems"
+      ]
+    },
+    {
+      "id": "appliances",
+      "name": "Large Home Appliances (Fridge, Washers, AC)",
+      "tamilName": "வீட்டு உபயோகப் பொருட்கள்",
+      "icon": "❄️",
+      "image": "assets/images/products/ref-1.jpg",
+      "order": 2,
+      "isActive": true,
+      "subcategories": [
+        "Refrigerators",
+        "Single-door Refrigerators",
+        "Double-door Refrigerators",
+        "Washing Machines",
+        "Air Conditioners",
+        "Air Coolers",
+        "Ceiling Fans",
+        "Pedestal Fans",
+        "Table Fans",
+        "Water Heaters",
+        "Water Purifiers",
+        "Stabilizers",
+        "Inverters & Batteries"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen Appliances (Mixer, Grinder, Stoves)",
+      "tamilName": "சமையலறை சாதனங்கள்",
+      "icon": "🍲",
+      "image": "assets/images/products/kit-1.jpg",
+      "order": 3,
+      "isActive": true,
+      "subcategories": [
+        "Mixer Grinders",
+        "Wet Grinders",
+        "Juicers",
+        "Gas Stoves",
+        "Induction Stoves",
+        "Pressure Cookers",
+        "Rice Cookers",
+        "Microwave Ovens",
+        "OTG Ovens",
+        "Electric Kettles"
+      ]
+    },
+    {
+      "id": "furniture",
+      "name": "Pure Teak Furniture & Cots",
+      "tamilName": "தேக்கு மர பர்னிச்சர்",
+      "icon": "🛏️",
+      "image": "assets/images/products/fur-1.jpg",
+      "order": 4,
+      "isActive": true,
+      "subcategories": [
+        "Teak Wood Cots",
+        "Wooden Beds",
+        "Sofas",
+        "Dining Tables",
+        "Wooden Chairs",
+        "Wardrobes",
+        "Dressing Tables",
+        "Mattresses"
+      ]
+    },
+    {
+      "id": "paathiram",
+      "name": "Paathiram & Household Utensils",
+      "tamilName": "பாத்திரங்கள் & சமையல் பொருட்கள்",
+      "icon": "🥘",
+      "image": "assets/images/siva-banner.jpg",
+      "order": 5,
+      "isActive": true,
+      "subcategories": [
+        "Stainless Steel Vessels",
+        "Brass Vessels",
+        "Copper Vessels",
+        "Aluminium Vessels",
+        "Cooking Vessels",
+        "Plates",
+        "Bowls",
+        "Tumblers",
+        "Storage Containers",
+        "Cookware Sets",
+        "Traditional Kitchen Utensils"
+      ]
+    },
+    {
+      "id": "wedding",
+      "name": "Wedding Seer Varisai — திருமண சீர்வரிசை",
+      "tamilName": "திருமண சீர்வரிசை",
+      "icon": "🎁",
+      "image": "assets/images/siva-banner.jpg",
+      "order": 6,
+      "isActive": true,
+      "subcategories": [
+        "Wedding Utensil Collections",
+        "Furniture Packages",
+        "Kitchen Appliance Packages",
+        "Electronics Packages",
+        "Traditional Household Collections",
+        "Custom Wedding Packages"
+      ]
+    }
+  ]
+}

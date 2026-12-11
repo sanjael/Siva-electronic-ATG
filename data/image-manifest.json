@@ -1,0 +1,279 @@
+{
+  "generatedAt": "2026-12-11T17:05:00.921Z",
+  "showroom": [
+    "assets/images/siva-logo.jpg",
+    "assets/images/siva-banner.jpg"
+  ],
+  "products": [
+    {
+      "filename": "ac",
+      "path": "assets/images/products/ac",
+      "category": "appliances"
+    },
+    {
+      "filename": "ac-1.jpg",
+      "path": "assets/images/products/ac-1.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "ac-2.jpg",
+      "path": "assets/images/products/ac-2.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "ac-3.jpg",
+      "path": "assets/images/products/ac-3.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "av-1.jpg",
+      "path": "assets/images/products/av-1.jpg",
+      "category": "av"
+    },
+    {
+      "filename": "av-2.jpg",
+      "path": "assets/images/products/av-2.jpg",
+      "category": "av"
+    },
+    {
+      "filename": "av-3.jpg",
+      "path": "assets/images/products/av-3.jpg",
+      "category": "av"
+    },
+    {
+      "filename": "av-4.jpg",
+      "path": "assets/images/products/av-4.jpg",
+      "category": "av"
+    },
+    {
+      "filename": "av-5.jpg",
+      "path": "assets/images/products/av-5.jpg",
+      "category": "av"
+    },
+    {
+      "filename": "av-6.jpg",
+      "path": "assets/images/products/av-6.jpg",
+      "category": "av"
+    },
+    {
+      "filename": "ceiling-fans",
+      "path": "assets/images/products/ceiling-fans",
+      "category": "appliances"
+    },
+    {
+      "filename": "clean",
+      "path": "assets/images/products/clean",
+      "category": "appliances"
+    },
+    {
+      "filename": "commercial-grinders",
+      "path": "assets/images/products/commercial-grinders",
+      "category": "appliances"
+    },
+    {
+      "filename": "cookers",
+      "path": "assets/images/products/cookers",
+      "category": "appliances"
+    },
+    {
+      "filename": "coolers",
+      "path": "assets/images/products/coolers",
+      "category": "appliances"
+    },
+    {
+      "filename": "fans",
+      "path": "assets/images/products/fans",
+      "category": "appliances"
+    },
+    {
+      "filename": "fridges",
+      "path": "assets/images/products/fridges",
+      "category": "appliances"
+    },
+    {
+      "filename": "fur-1.jpg",
+      "path": "assets/images/products/fur-1.jpg",
+      "category": "furniture"
+    },
+    {
+      "filename": "fur-2.jpg",
+      "path": "assets/images/products/fur-2.jpg",
+      "category": "furniture"
+    },
+    {
+      "filename": "fur-3.jpg",
+      "path": "assets/images/products/fur-3.jpg",
+      "category": "furniture"
+    },
+    {
+      "filename": "fur-4.jpg",
+      "path": "assets/images/products/fur-4.jpg",
+      "category": "furniture"
+    },
+    {
+      "filename": "fur-5.jpg",
+      "path": "assets/images/products/fur-5.jpg",
+      "category": "furniture"
+    },
+    {
+      "filename": "furniture",
+      "path": "assets/images/products/furniture",
+      "category": "furniture"
+    },
+    {
+      "filename": "gas-stoves",
+      "path": "assets/images/products/gas-stoves",
+      "category": "appliances"
+    },
+    {
+      "filename": "iron-boxes",
+      "path": "assets/images/products/iron-boxes",
+      "category": "appliances"
+    },
+    {
+      "filename": "kit-1.jpg",
+      "path": "assets/images/products/kit-1.jpg",
+      "category": "kitchen"
+    },
+    {
+      "filename": "kit-10.jpg",
+      "path": "assets/images/products/kit-10.jpg",
+      "category": "kitchen"
+    },
+    {
+      "filename": "kit-2.jpg",
+      "path": "assets/images/products/kit-2.jpg",
+      "category": "kitchen"
+    },
+    {
+      "filename": "kit-3.jpg",
+      "path": "assets/images/products/kit-3.jpg",
+      "category": "kitchen"
+    },
+    {
+      "filename": "kit-4.jpg",
+      "path": "assets/images/products/kit-4.jpg",
+      "category": "kitchen"
+    },
+    {
+      "filename": "kit-5.jpg",
+      "path": "assets/images/products/kit-5.jpg",
+      "category": "kitchen"
+    },
+    {
+      "filename": "kit-6.jpg",
+      "path": "assets/images/products/kit-6.jpg",
+      "category": "kitchen"
+    },
+    {
+      "filename": "kit-7.jpg",
+      "path": "assets/images/products/kit-7.jpg",
+      "category": "kitchen"
+    },
+    {
+      "filename": "kit-8.jpg",
+      "path": "assets/images/products/kit-8.jpg",
+      "category": "kitchen"
+    },
+    {
+      "filename": "kit-9.jpg",
+      "path": "assets/images/products/kit-9.jpg",
+      "category": "kitchen"
+    },
+    {
+      "filename": "microwaves",
+      "path": "assets/images/products/microwaves",
+      "category": "appliances"
+    },
+    {
+      "filename": "mixers",
+      "path": "assets/images/products/mixers",
+      "category": "appliances"
+    },
+    {
+      "filename": "real",
+      "path": "assets/images/products/real",
+      "category": "appliances"
+    },
+    {
+      "filename": "ref-1.jpg",
+      "path": "assets/images/products/ref-1.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "ref-2.jpg",
+      "path": "assets/images/products/ref-2.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "ref-3.jpg",
+      "path": "assets/images/products/ref-3.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "ref-4.jpg",
+      "path": "assets/images/products/ref-4.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "ref-5.jpg",
+      "path": "assets/images/products/ref-5.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "ro-systems",
+      "path": "assets/images/products/ro-systems",
+      "category": "appliances"
+    },
+    {
+      "filename": "vessels",
+      "path": "assets/images/products/vessels",
+      "category": "appliances"
+    },
+    {
+      "filename": "wash-1.jpg",
+      "path": "assets/images/products/wash-1.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "wash-2.png",
+      "path": "assets/images/products/wash-2.png",
+      "category": "appliances"
+    },
+    {
+      "filename": "wash-3.jpg",
+      "path": "assets/images/products/wash-3.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "wash-4.jpg",
+      "path": "assets/images/products/wash-4.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "washers",
+      "path": "assets/images/products/washers",
+      "category": "appliances"
+    },
+    {
+      "filename": "wat-1.jpg",
+      "path": "assets/images/products/wat-1.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "wat-2.jpg",
+      "path": "assets/images/products/wat-2.jpg",
+      "category": "appliances"
+    },
+    {
+      "filename": "water-heaters",
+      "path": "assets/images/products/water-heaters",
+      "category": "appliances"
+    },
+    {
+      "filename": "wet-grinders",
+      "path": "assets/images/products/wet-grinders",
+      "category": "appliances"
+    }
+  ]
+}

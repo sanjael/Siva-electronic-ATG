@@ -1,0 +1,71 @@
+{
+  "_version": 1,
+  "updatedAt": "2026-12-11T17:05:00.922Z",
+  "settings": {
+    "businessName": "Siva Electronics & Home Appliances",
+    "tamilName": "சிவா எலக்ட்ரானிக்ஸ் & ஹோம் அப்ளையன்ஸ்",
+    "tagline": "The Auspicious Showroom for Wedding Seervarisai, Audio-Visual & Home Appliances",
+    "logo": "assets/images/siva-logo.jpg",
+    "phone": "+91 97878 99799",
+    "altPhone": "",
+    "whatsapp": "919787899799",
+    "email": "sivaelectronics.atg@gmail.com",
+    "address": "218, Pattukottai Road, Near Government Hospital, Aranthangi, Pudukkottai District - 614616",
+    "timing": "Monday to Sunday: 9:30 AM to 9:30 PM (Open All 7 Days)",
+    "landmarks": "Near Government Hospital, Pattukottai Road, Aranthangi",
+    "deliveryAreas": "Aranthangi Town, Avudaiyarkoil, Kattumavadi, Manamelkudi, Peravurani, Pattukottai & Pudukkottai Surrounding Areas",
+    "announcement": {
+      "enabled": true,
+      "tag": "WEDDING FESTIVAL SPECIAL",
+      "text": "திருமண சீர்வரிசை பொருட்கள் அனைத்தும் ஒரே இடத்தில்! | Wedding Seervarisai, 4K TVs & Home Appliances",
+      "ctaLabel": "Wedding Collections"
+    },
+    "heroBanners": [
+      {
+        "id": "hero-1",
+        "image": "assets/images/showroom/siva-welcome-banner.jpg",
+        "badge": "Siva Electronics & Home Appliances",
+        "title": "Welcome to Siva Electronics & Home Appliances — Aranthangi!",
+        "subtitle": "Trusted Aranthangi showroom for Electronics, Home Appliances, Pure Teak Furniture & Wedding Seervarisai.",
+        "active": true
+      },
+      {
+        "id": "hero-2",
+        "image": "assets/images/showroom/showroom-exterior.jpg",
+        "badge": "Siva TV Showroom • Electronics & Furniture",
+        "title": "Welcome to Siva Electronics & Home Appliances — Aranthangi!",
+        "subtitle": "Visit our grand Aranthangi showroom for 4K Smart TVs, Refrigerators, Washing Machines, Kitchen Appliances, Pure Teak Furniture & Wedding Seervarisai.",
+        "active": true
+      },
+      {
+        "id": "hero-2",
+        "image": "assets/images/showroom/showroom-fans-appliances.jpg",
+        "badge": "Home Cooling & Laundry Zone",
+        "title": "Ceiling Fans, Refrigerators, Washing Machines & Air Coolers",
+        "subtitle": "Wide range of designer ceiling fans, single & double-door refrigerators, and front/top-load washing machines.",
+        "active": true
+      },
+      {
+        "id": "hero-4",
+        "image": "assets/images/showroom/showroom-seervarisai.jpg",
+        "badge": "திருமண சீர்வரிசை சிறப்பு",
+        "title": "Wedding Seervarisai — Complete Electronics, Furniture & Paathiram",
+        "subtitle": "All auspicious wedding essentials under one roof at Siva Electronics & Home Appliances, Aranthangi.",
+        "active": true
+      }
+    ],
+    "aboutContent": "Siva Electronics & Home Appliances in Aranthangi (ATG) is a complete family showroom offering Audio-Visual systems, Large Home Appliances, Kitchen Appliances, Pure Teak Wood Furniture, Traditional Paathiram & Household Utensils, and curated Wedding Seervarisai packages.",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "youtube": "",
+      "mapsUrl": "https://maps.google.com/?q=218,+Pattukottai+Road,+Near+Government+Hospital,+Aranthangi"
+    },
+    "developerCredit": {
+      "visible": true,
+      "text": "Developed by ATG Techz",
+      "url": "https://atgtechz.com/"
+    },
+    "pollingIntervalMs": 12000
+  }
+}

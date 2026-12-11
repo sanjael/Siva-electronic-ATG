@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Siva Electronics &amp; Home Appliances | Aranthangi (ATG)</title>
+  <meta name="description" content="Siva Electronics & Home Appliances, Aranthangi (ATG) — Audio-Visual 4K Smart TVs, Refrigerators, Washing Machines, Air Conditioners, Kitchen Appliances, Pure Teak Furniture, Paathiram & Wedding Seervarisai Collections.">
+  <meta name="theme-color" content="#C62828">
+  <link rel="canonical" href="https://sivaelectronicsatg.in/">
+  <meta property="og:title" content="Siva Electronics & Home Appliances | Aranthangi (ATG)">
+  <meta property="og:description" content="Complete showroom for Audio-Visual, Home & Kitchen Appliances, Pure Teak Furniture, Paathiram & Wedding Seervarisai in Aranthangi.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/siva-banner.jpg">
+  <link rel="icon" type="image/jpeg" href="assets/images/siva-logo.jpg">
+  <link rel="preload" as="image" href="assets/images/siva-logo.jpg">
+  <link rel="preload" as="image" href="assets/images/siva-banner.jpg">
+  <link rel="stylesheet" href="assets/css/style.css?v=5.1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Siva Electronics & Home Appliances",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "218, Pattukottai Road, Near Government Hospital",
+      "addressLocality": "Aranthangi",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "614616",
+      "addressCountry": "IN"
+    },
+    "telephone": "+919787899799"
+  }
+  </script>
+</head>
+<body id="top">
+
+  <!-- 1. Main Navigation Header -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-wrapper" title="Siva Electronics Home">
+        <img src="assets/images/siva-logo.jpg" data-bind="logoSrc" alt="Siva Electronics Logo" width="80" height="80" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-title-tamil" data-bind="businessName">Siva Electronics &amp; Home Appliances</span>
+          <span class="brand-location-badge">📍 ARANTHANGI</span>
+        </div>
+      </a>
+
+      <nav class="primary-nav-links" aria-label="Primary Navigation">
+        <a href="#top">Home</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+            Departments ▾
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <button type="button" class="nav-dropdown-item" onclick="filterByCategory('paathiram')">
+              <strong>Vessels &amp; Kitchenware</strong>
+              <span>பாத்திரங்கள்</span>
+            </button>
+            <button type="button" class="nav-dropdown-item" onclick="filterByCategory('furniture')">
+              <strong>Furniture</strong>
+              <span>மரச்சாமான்கள்</span>
+            </button>
+            <button type="button" class="nav-dropdown-item" onclick="filterByCategory('appliances')">
+              <strong>Home Appliances &amp; Electronics</strong>
+              <span>வீட்டு உபயோக சாதனங்கள்</span>
+            </button>
+            <button type="button" class="nav-dropdown-item" onclick="filterByCategory('wedding')">
+              <strong>Wedding Seer Varisai</strong>
+              <span>திருமண சீர்வரிசை</span>
+            </button>
+          </div>
+        </div>
+        <a href="#catalogSection">Products</a>
+        <a href="#brandsSection">Brands</a>
+        <a href="#catalogSection" onclick="showOffersOnly()">Offers</a>
+        <a href="#contactSection">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+919787899799" data-bind="phoneHref" class="btn-header-call header-top-btn" title="Call +91 97878 99799">
+          <span>📞 Call</span>
+        </a>
+        <a href="https://wa.me/919787899799" data-bind="waHref" target="_blank" rel="noopener" class="btn-header-wa header-top-btn" title="WhatsApp Enquiry">
+          <span>💬 WhatsApp</span>
+        </a>
+        <button class="btn-hamburger" onclick="toggleMobileMenu()" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Hamburger Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <a href="#top" onclick="toggleMobileMenu()">Home</a>
+      <a href="#catalogSection" onclick="filterByCategory('paathiram');toggleMobileMenu()">Vessels &amp; Kitchenware (பாத்திரங்கள்)</a>
+      <a href="#catalogSection" onclick="filterByCategory('furniture');toggleMobileMenu()">Furniture (மரச்சாமான்கள்)</a>
+      <a href="#catalogSection" onclick="filterByCategory('appliances');toggleMobileMenu()">Home Appliances &amp; Electronics</a>
+      <a href="#catalogSection" onclick="toggleMobileMenu()">Products</a>
+      <a href="#brandsSection" onclick="toggleMobileMenu()">Brands</a>
+      <a href="#catalogSection" onclick="showOffersOnly();toggleMobileMenu()">Offers</a>
+      <a href="#contactSection" onclick="toggleMobileMenu()">Contact</a>
+      <a href="tel:+919787899799" data-bind="phoneHref" onclick="toggleMobileMenu()">📞 Call +91 97878 99799</a>
+      <a href="https://wa.me/919787899799" data-bind="waHref" target="_blank" rel="noopener" onclick="toggleMobileMenu()">💬 WhatsApp Enquiry</a>
+    </div>
+  </header>
+
+  <!-- 3. Homepage Hero (Image-Only Auto Carousel) -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid" style="grid-template-columns: 1fr;">
+        <div class="hero-card hero-banner-main">
+          <div class="hero-banner-img-wrap">
+            <img id="heroBannerImg" src="assets/images/showroom/siva-welcome-banner.jpg" alt="Siva Electronics & Home Appliances Showroom Aranthangi" class="hero-banner-img">
+            <div class="hero-carousel-dots" id="heroCarouselDots"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Product Catalogue -->
+  <section class="catalog-section" id="catalogSection" style="padding:2rem 0 2.5rem;">
+    <div class="container">
+      <div class="quick-dept-row" aria-label="Showroom Departments">
+        <button type="button" class="quick-dept-card" onclick="filterByCategory('paathiram')">
+          <span class="quick-dept-icon" aria-hidden="true">🍲</span>
+          <div class="quick-dept-text">
+            <strong>Vessels &amp; Kitchenware</strong>
+            <span>பாத்திரங்கள்</span>
+          </div>
+        </button>
+        <button type="button" class="quick-dept-card" onclick="filterByCategory('furniture')">
+          <span class="quick-dept-icon" aria-hidden="true">🛋️</span>
+          <div class="quick-dept-text">
+            <strong>Furniture</strong>
+            <span>மரச்சாமான்கள்</span>
+          </div>
+        </button>
+        <button type="button" class="quick-dept-card" onclick="filterByCategory('appliances')">
+          <span class="quick-dept-icon" aria-hidden="true">📺</span>
+          <div class="quick-dept-text">
+            <strong>Home Appliances &amp; Electronics</strong>
+            <span>வீட்டு உபயோக சாதனங்கள்</span>
+          </div>
+        </button>
+        <button type="button" class="quick-dept-card quick-dept-wedding" onclick="filterByCategory('wedding')">
+          <span class="quick-dept-icon" aria-hidden="true">💍</span>
+          <div class="quick-dept-text">
+            <strong>Wedding Seer Varisai</strong>
+            <span>திருமண சீர்வரிசை</span>
+          </div>
+        </button>
+      </div>
+
+      <div class="section-header" style="margin-bottom:1rem;">
+        <div>
+          <h2 class="section-title">Showroom Product Catalogue</h2>
+          <p class="section-subtitle" id="catalogResultCount">Loading products...</p>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+      <div class="catalog-pagination" id="catalogPagination"></div>
+    </div>
+  </section>
+
+  <!-- 7. Brand Section -->
+  <section class="brands-section" id="brandsSection">
+    <div class="container" style="text-align:center;">
+      <h2 class="section-title">Brands Available at Our Showroom</h2>
+      <p class="section-subtitle">Click any brand below to view matching products</p>
+      <div class="brands-grid" id="brandsGrid"></div>
+    </div>
+  </section>
+
+  <!-- 9. About Us & Contact Section -->
+  <section class="info-section" id="aboutSection">
+    <div class="container">
+      <div class="info-grid">
+        <div class="info-card">
+          <h2 class="section-title" style="margin-bottom:0.65rem;">About <span data-bind="businessName">Siva Electronics &amp; Home Appliances</span></h2>
+          <p data-bind="aboutContent" style="font-size:0.92rem;color:#334155;line-height:1.65;"></p>
+        </div>
+        <div class="info-card" id="contactSection">
+          <h2 class="section-title" style="margin-bottom:0.65rem;">Visit &amp; Contact Showroom</h2>
+          <p style="font-size:0.9rem;color:#111827;margin-bottom:0.45rem;"><strong>Address:</strong> <span data-bind="address">218, Pattukottai Road, Near Government Hospital, Aranthangi, Pudukkottai District - 614616</span></p>
+          <p style="font-size:0.9rem;color:#111827;margin-bottom:0.45rem;"><strong>Phone:</strong> <span data-bind="phoneDisplay">+91 97878 99799</span></p>
+          <p style="font-size:0.9rem;color:#111827;margin-bottom:0.85rem;"><strong>Hours:</strong> <span data-bind="timing"></span></p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
+            <a href="tel:+919787899799" data-bind="phoneHref" class="btn-header-call">📞 Call Now</a>
+            <a href="https://wa.me/919787899799" data-bind="waHref" target="_blank" rel="noopener" class="btn-header-wa">💬 WhatsApp Us</a>
+            <a href="https://maps.google.com/?q=218,+Pattukottai+Road,+Near+Government+Hospital,+Aranthangi" target="_blank" rel="noopener" class="btn-clear-filters">📍 Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Dark-Red Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title" data-bind="businessName">Siva Electronics &amp; Home Appliances</div>
+          <p style="font-size:0.84rem;color:rgba(255,255,255,0.85);line-height:1.55;" data-bind="address">218, Pattukottai Road, Near Government Hospital, Aranthangi, Pudukkottai District - 614616</p>
+          <p style="font-size:0.84rem;margin-top:0.5rem;">📞 <span data-bind="phoneDisplay">+91 97878 99799</span></p>
+        </div>
+        <div>
+          <div class="footer-title">Product Categories</div>
+          <ul class="footer-links">
+            <li><a href="#catalogSection" onclick="filterByCategory('av')">Audio &amp; Visual (4K TVs)</a></li>
+            <li><a href="#catalogSection" onclick="filterByCategory('appliances')">Large Home Appliances</a></li>
+            <li><a href="#catalogSection" onclick="filterByCategory('kitchen')">Kitchen Appliances</a></li>
+            <li><a href="#catalogSection" onclick="filterByCategory('furniture')">Pure Teak Furniture &amp; Cots</a></li>
+            <li><a href="#catalogSection" onclick="filterByCategory('paathiram')">Paathiram &amp; Utensils</a></li>
+            <li><a href="#catalogSection" onclick="filterByCategory('wedding')">Wedding Seer Varisai</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#catalogSection" onclick="filterByCategory('wedding')">Wedding Collections</a></li>
+            <li><a href="#gallerySection">Showroom Gallery</a></li>
+            <li><a href="#aboutSection">About Us</a></li>
+            <li><a href="#contactSection">Contact Us</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span id="dynamicYear">2026</span> <span data-bind="businessName">Siva Electronics &amp; Home Appliances</span>. All rights reserved.</div>
+        <div id="developerCredit">
+          <a href="https://atgtechz.com/" target="_blank" rel="noopener" style="color:#FDE68A;font-weight:700;">Developed by ATG Techz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-overlay" id="productModal" role="dialog" aria-modal="true" aria-label="Product Details">
+    <div class="modal-dialog" style="max-width:960px;">
+      <div class="modal-header">
+        <h4 id="productModalTitle">Product Details</h4>
+        <button class="modal-close" onclick="closeProductModal()" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Enquiry List Drawer -->
+  <div class="drawer-overlay" id="quoteDrawerOverlay">
+    <div class="quote-drawer">
+      <div class="drawer-header">
+        <h4>My Enquiry List</h4>
+        <button class="modal-close" onclick="toggleQuoteDrawer()" aria-label="Close">✕</button>
+      </div>
+      <div class="drawer-body" id="quoteDrawerBody"></div>
+      <div class="drawer-footer">
+        <button class="btn-header-wa" style="width:100%;justify-content:center;" onclick="sendCombinedWhatsappEnquiry()">
+          💬 Send Combined WhatsApp Enquiry
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox -->
+  <div class="lightbox-overlay" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Gallery Viewer">
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Showroom Photo">
+      <p id="lightboxCaption" style="margin-top:0.65rem;font-weight:700;"></p>
+      <div class="lightbox-nav">
+        <button class="lightbox-btn" onclick="stepLightbox(-1)">← Prev</button>
+        <button class="lightbox-btn" onclick="closeLightbox()" style="background:#334155;">Close ✕</button>
+        <button class="lightbox-btn" onclick="stepLightbox(1)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="assets/js/products-data.js" defer></script>
+  <script src="assets/js/app.js?v=7.5" defer></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | Siva Electronics &amp; Home Appliances</title>
+  <meta name="description" content="View specifications, offers, and send WhatsApp enquiry for products at Siva Electronics & Home Appliances, Aranthangi.">
+  <link rel="icon" type="image/jpeg" href="assets/images/siva-logo.jpg">
+  <link rel="stylesheet" href="assets/css/style.css?v=4.0">
+</head>
+<body>
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wrapper">
+        <img src="assets/images/siva-logo.jpg" alt="Siva Electronics Logo" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-title-tamil">SIVA</span>
+          <span class="brand-sub-tamil">ELECTRONICS &amp; HOME APPLIANCES</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="btn-header-call">← Back to Catalogue</a>
+        <a href="https://wa.me/919787899799" target="_blank" rel="noopener" class="btn-header-wa">💬 WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding:2rem 1rem;" id="productDetailContainer">
+    <p>Loading product details...</p>
+  </main>
+
+  <script>
+    (async function () {
+      const container = document.getElementById('productDetailContainer');
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id') || decodeURIComponent(window.location.pathname.replace(/^\/product\//, ''));
+      if (!id) {
+        container.innerHTML = '<p>Product ID missing. <a href="index.html" style="color:#C62828;font-weight:700;">Return to Catalogue</a></p>';
+        return;
+      }
+      try {
+        const res = await fetch(`/api/public/products?id=${encodeURIComponent(id)}&t=${Date.now()}`, { cache: 'no-store' });
+        const data = await res.json();
+        if (!res.ok || !data.ok || !data.product) {
+          container.innerHTML = '<p>Product not found. <a href="index.html" style="color:#C62828;font-weight:700;">Browse All Products</a></p>';
+          return;
+        }
+        const p = data.product;
+        document.title = `${p.name} | Siva Electronics & Home Appliances`;
+        const orig = p.originalPrice ? '₹' + Number(p.originalPrice).toLocaleString('en-IN') : null;
+        const offer = (p.offerPrice ?? p.price) ? '₹' + Number(p.offerPrice ?? p.price).toLocaleString('en-IN') : null;
+        const disc = (p.originalPrice && (p.offerPrice ?? p.price) && p.originalPrice > (p.offerPrice ?? p.price))
+          ? Math.round(((p.originalPrice - (p.offerPrice ?? p.price)) / p.originalPrice) * 100) : 0;
+
+        const msg = `Hello Siva Electronics & Home Appliances,\n\nI am interested in the following product:\n\nProduct: ${p.name}\nProduct ID: ${p.id}\nBrand: ${p.brand}\n${orig ? `Original Price: ${orig}\n` : ''}${offer ? `Offer Price: ${offer}\n` : ''}Product Link: ${window.location.href}\n\nPlease confirm availability and further details.\n\nThank you.`;
+        const waUrl = `https://wa.me/919787899799?text=${encodeURIComponent(msg)}`;
+        const imgs = (p.images && p.images.length) ? p.images : [p.image || 'assets/images/siva-logo.jpg'];
+
+        const specsHtml = Object.entries(p.specs || {}).map(([k, v]) => `
+          <tr><td style="padding:0.5rem;font-weight:700;color:#475569;border-bottom:1px solid #E2E8F0;text-transform:capitalize;">${k}</td><td style="padding:0.5rem;border-bottom:1px solid #E2E8F0;">${v}</td></tr>
+        `).join('');
+
+        const relatedHtml = (data.related || []).map(r => `
+          <a href="product.html?id=${encodeURIComponent(r.id)}" class="product-card" style="padding:0.85rem;">
+            <img src="${r.image}" alt="${r.name}" style="height:130px;object-fit:contain;margin:0 auto;">
+            <div style="font-size:0.85rem;font-weight:700;margin-top:0.5rem;">${r.name}</div>
+          </a>
+        `).join('');
+
+        container.innerHTML = `
+          <div style="background:#fff;padding:1.5rem;border-radius:16px;border:1px solid #E2E8F0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;">
+            <div>
+              <img id="mainDetailImg" src="${imgs[0]}" alt="${p.name}" style="width:100%;max-height:380px;object-fit:contain;border-radius:12px;background:#FFF8F8;padding:0.75rem;">
+            </div>
+            <div>
+              <span style="font-size:0.8rem;font-weight:800;color:#C62828;text-transform:uppercase;">${p.brand} ${p.modelNumber ? '• ' + p.modelNumber : ''}</span>
+              <h1 style="font-size:1.5rem;font-weight:900;color:#111827;margin:0.4rem 0;">${p.name}</h1>
+              <p style="color:#475569;margin-bottom:1rem;">${p.fullDescription || p.shortDescription || ''}</p>
+              <div style="margin-bottom:1.25rem;">
+                ${offer ? `<span style="font-size:1.75rem;font-weight:900;color:#C62828;">${offer}</span>` : '<span style="font-size:1.2rem;font-weight:800;color:#C62828;">Contact for Price</span>'}
+                ${orig && disc > 0 ? `<span style="text-decoration:line-through;color:#64748B;margin-left:0.6rem;">${orig}</span><span style="background:#FEE2E2;color:#991B1B;font-weight:800;padding:0.2rem 0.6rem;border-radius:999px;margin-left:0.5rem;font-size:0.8rem;">${disc}% OFF</span>` : ''}
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-bottom:1.25rem;">
+                <a href="${waUrl}" target="_blank" rel="noopener" class="btn-header-wa">💬 Enquire on WhatsApp</a>
+                <button onclick="navigator.clipboard?.writeText(window.location.href);alert('Product link copied!');" class="btn-clear-filters">🔗 Share Link</button>
+              </div>
+              ${specsHtml ? `<table style="width:100%;border-collapse:collapse;font-size:0.88rem;">${specsHtml}</table>` : ''}
+            </div>
+          </div>
+          ${relatedHtml ? `<h2 style="margin:2rem 0 1rem;font-size:1.25rem;font-weight:900;">Related Products</h2><div class="products-grid">${relatedHtml}</div>` : ''}
+        `;
+      } catch {
+        container.innerHTML = '<p>Unable to load product details right now.</p>';
+      }
+    })();
+  </script>
+</body>
+</html>

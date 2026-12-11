@@ -1,0 +1,42 @@
+{
+  "_version": 1,
+  "updatedAt": "2026-12-11T17:05:00.922Z",
+  "items": [
+    {
+      "id": "gal-1",
+      "section": "Full Showroom View",
+      "title": "Siva TV Showroom, Electronics & Furniture — Exterior View",
+      "image": "assets/images/showroom/showroom-exterior.jpg"
+    },
+    {
+      "id": "gal-2",
+      "section": "Television Section",
+      "title": "4K Smart TVs & Mixer Grinders Showroom Display",
+      "image": "assets/images/showroom/showroom-tv-mixers.jpg"
+    },
+    {
+      "id": "gal-3",
+      "section": "Fan Collections",
+      "title": "Designer Ceiling Fans, Refrigerators & Washing Machines",
+      "image": "assets/images/showroom/showroom-fans-appliances.jpg"
+    },
+    {
+      "id": "gal-4",
+      "section": "Kitchen Appliances Section",
+      "title": "Refrigerators, Gas Stoves & Mixer Grinders Aisle",
+      "image": "assets/images/showroom/showroom-fridge-stoves.jpg"
+    },
+    {
+      "id": "gal-5",
+      "section": "Paathiram Section",
+      "title": "திருமண சீர்வரிசை — Complete Vessels, Furniture & Electronics Display",
+      "image": "assets/images/showroom/showroom-seervarisai.jpg"
+    },
+    {
+      "id": "gal-6",
+      "section": "Furniture Section",
+      "title": "Pure Teak Wood Cots & Bedroom Sets",
+      "image": "assets/images/products/fur-1.jpg"
+    }
+  ]
+}

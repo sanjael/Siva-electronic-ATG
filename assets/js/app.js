@@ -211,7 +211,9 @@ function applySettingsToDom() {
     devEl.style.display = s.developerCredit.visible === false ? 'none' : '';
     const link = devEl.querySelector('a');
     if (link) {
-      link.textContent = s.developerCredit.text || 'Developed by ATG Techz';
+      link.textContent = (s.developerCredit.text && s.developerCredit.text !== 'Developed by ATG Techz')
+        ? s.developerCredit.text
+        : 'Designed & Developed by ATG techZ';
       link.href = s.developerCredit.url || 'https://atgtechz.com/';
     }
   }

@@ -24,6 +24,7 @@
     }
   ],
   "rewrites": [
+    { "source": "/api/public/:type", "destination": "/api/public?type=:type" },
     { "source": "/admin", "destination": "/admin/index.html" },
     { "source": "/admin/", "destination": "/admin/index.html" },
     { "source": "/product/(.*)", "destination": "/product.html" }

@@ -34,12 +34,12 @@ const MIME_TYPES = {
 };
 
 const API_ROUTES = {
-  '/api/public/catalog': './api/public/catalog.js',
-  '/api/public/products': './api/public/products.js',
-  '/api/public/categories': './api/public/categories.js',
-  '/api/public/wedding-packages': './api/public/wedding-packages.js',
-  '/api/public/settings': './api/public/settings.js',
-  '/api/public/gallery': './api/public/gallery.js',
+  '/api/public/catalog': './api/public.js',
+  '/api/public/products': './api/public.js',
+  '/api/public/categories': './api/public.js',
+  '/api/public/wedding-packages': './api/public.js',
+  '/api/public/settings': './api/public.js',
+  '/api/public/gallery': './api/public.js',
   '/api/admin/login': './api/admin/login.js',
   '/api/admin/logout': './api/admin/logout.js',
   '/api/admin/session': './api/admin/session.js',

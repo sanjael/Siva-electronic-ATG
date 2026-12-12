@@ -5,7 +5,7 @@
  */
 
 const ENQUIRY_STORAGE_KEY = 'siva_enquiry_list_v2';
-const DEFAULT_POLL_MS = 12000;
+const DEFAULT_POLL_MS = 60000;
 
 const state = {
   products: [],
